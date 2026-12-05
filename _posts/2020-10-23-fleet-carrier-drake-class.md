@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Le Fleet Carrier"
+title:  "Fleet Carrier in Elite Dangerous: guida, costi e a cosa servono"
 date:   2020-10-23
 excerpt: "Fleet Carrier: cosa sono e quanto costano questi colossali vascelli in Elite Dangerous? Sono davvero utili? Ce lo spiega l'Ammiraglio Scorprion in persona"
 image: "/images/posts/fleet-carriers/PS_Messages_20200824_091657.jpg"
