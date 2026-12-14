@@ -15,6 +15,7 @@ Cronaca Galattica dell'Alto Comando Flotta Stellare</p>
 
 <p>Wong Sher, Capitale della Flotta Stellare</p>
 </div>
+<span class="image fit"><img src="/images/Elite-Division-png.png" alt=""></span>
 
 <span class="image fit"><img src="/images/posts/acfs-bgs-tool/tool.png" alt="La tabella dell'ACFS BGS Tool con i sistemi di Flotta Stellare ordinati per priorità"></span>
 
@@ -82,5 +83,7 @@ In pochi giorni il tool è diventato il primo posto in cui guardiamo dopo il tic
 - la [mappa 3D](/map/) del sito che legge direttamente i dati del tool, così resta sempre aggiornata da sola.
 
 Nel frattempo il tool vi aspetta qui: **[flottastellare.it/acfs-bgs-tool](https://flottastellare.it/acfs-bgs-tool/)**. Apritelo, giocateci, e se qualcosa non vi torna ditecelo su Discord: molte delle novità di questi giorni sono nate proprio così.
+
+<span class="image fit"><img src="/images/Elite-Division-png.png" alt=""></span>
 
 > Per anni il BGS della Flotta si è fatto con fogli di calcolo, schede aperte e tanta memoria. Oggi abbiamo una tabella che si aggiorna da sola. La domanda però è sempre la stessa: dove lavoriamo oggi? o7

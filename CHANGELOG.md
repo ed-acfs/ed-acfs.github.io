@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.10.0] - 2026-12-14 — Law & Disorder nel menu Il Gioco e sul blog
+
+- Nuova pagina **`/law-and-disorder/`** (`about/law-and-disorder.md`), nello stesso stile di Vanguards e
+  Operations: l'aggiornamento 4.5.0.0 del 9 dicembre 2026 su crimine e punizione (Unconfirmed Bounty,
+  Crime Tier, fine degli Interstellar Factors, Record Cleaner, Pilots' Federation Bounty, pirateria,
+  contrabbando, sistemi Criminal, effetti sul BGS e sul Powerplay, Copperhead). Fonti ufficiali in fondo.
+- Voce "Law & Disorder" nel menu "Il Gioco" in `_data/navigation.yml`, dopo Operations (ordine di uscita).
+- Nuovo post `_posts/2026-12-14-law-and-disorder.md` con le novità principali e un rimando alla pagina.
+- Post `2026-10-08-acfs-bgs-tool.md`: aggiunti i due divisori Elite-Division che mancavano (dopo il box di
+  intestazione e prima della chiusura).
+
 ## [1.9.3] - 2026-12-14 — Mappa: il Record Cleaner al posto dell'Interstellar Factor
 
 - Con l'aggiornamento Law & Disorder del 9 dicembre 2026 il gioco ha tolto l'Interstellar Factors e ha
