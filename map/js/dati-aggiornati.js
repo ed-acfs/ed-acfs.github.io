@@ -1,6 +1,6 @@
 /**
  * Dati aggiornati per la mappa: sistemi, stato Controllato / Non Controllato, Material Trader,
- * Technology Broker e Interstellar Factor arrivano dal server dello Squadrone (/v1/site: Spansh più
+ * Technology Broker e Record Cleaner arrivano dal server dello Squadrone (/v1/site: Spansh più
  * EDDN), oppure, se non risponde, dal bgs.json dell'ACFS BGS Tool. sistemi.json resta la base per
  * quello che si scrive a mano (categorie, Capitale, note "infos", Spedizione Verso il Niente) e la
  * copia di riserva se nessuna delle due fonti risponde.
@@ -12,7 +12,7 @@
   var TOOL_DATA = 'https://flottastellare.it/acfs-bgs-tool/data/bgs.json';
   var FACTION = 'Flotta Stellare';
   var TIMEOUT_MS = 8000;
-  var CAPITALE = 0, CONTROLLATO = 1, NON_CONTROLLATO = 2, INTERSTELLAR_FACTOR = 6;
+  var CAPITALE = 0, CONTROLLATO = 1, NON_CONTROLLATO = 2, RECORD_CLEANER = 6;
   var MATERIAL_TRADER = { Raw: 3, Manufactured: 4, Encoded: 5 };
   var TECH_BROKER = { Human: 7, Guardian: 8 };
   // Un elenco con molti meno sistemi della mappa è più probabilmente una risposta sbagliata che una ritirata in massa.
@@ -62,7 +62,7 @@
           services: {
             material_trader: kinds('material_trader'),
             technology_broker: kinds('technology_broker'),
-            interstellar_factors: assets.some(function (a) { return a.interstellar_factors === true; }),
+            record_cleaner: assets.some(function (a) { return a.record_cleaner === true; }),
           },
         };
       }),
@@ -72,7 +72,7 @@
   function serviceCats(services) {
     var cats = [];
     services.material_trader.forEach(function (k) { if (MATERIAL_TRADER[k] !== undefined) cats.push(MATERIAL_TRADER[k]); });
-    if (services.interstellar_factors) cats.push(INTERSTELLAR_FACTOR);
+    if (services.record_cleaner) cats.push(RECORD_CLEANER);
     services.technology_broker.forEach(function (k) { if (TECH_BROKER[k] !== undefined) cats.push(TECH_BROKER[k]); });
     return cats.filter(function (c, i) { return cats.indexOf(c) === i; }).sort(function (a, b) { return a - b; });
   }

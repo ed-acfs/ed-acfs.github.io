@@ -91,12 +91,12 @@ legge i sistemi dal server dello Squadrone (`https://api.flottastellare.it/v1/si
 il flusso EDDN, vedi il repo `acfs-server`) e li unisce a `map/json_files/sistemi.json`, che resta la base
 per ciò che si scrive a mano (categorie, Capitale, note `infos`, Spedizione Verso il Niente). Per i sistemi
 della Flotta prende coordinate, stato Controllato/Non Controllato, Material Trader, Technology Broker e
-Interstellar Factor; aggiunge i sistemi nuovi e toglie quelli in cui la Flotta non è più presente.
+Record Cleaner; aggiunge i sistemi nuovi e toglie quelli in cui la Flotta non è più presente.
 
 - Se il server non risponde, usa il `bgs.json` dell'ACFS BGS Tool; se manca anche quello, `sistemi.json`
   così com'è. In basso a sinistra la mappa dice da dove vengono i dati e di quando.
-- Il server applica la soglia del tool sugli Interstellar Factors: quelli di stazioni che Spansh non
-  aggiorna da un anno non compaiono.
+- Il server applica la soglia del tool sui Record Cleaner (fino al 9 dicembre 2026, Interstellar
+  Factors): quelli di stazioni che Spansh non aggiorna da un anno non compaiono.
 - In locale l'API del server accetta solo i nostri domini: per provare con un'API sul proprio PC,
   `/map/?api=http://localhost:8081/v1/site` (vale solo su `localhost`).
 
@@ -122,7 +122,7 @@ alcuna API key — per:
 - aggiungere i sistemi mancanti, con coordinate reali;
 - aggiornare lo stato Controllato/Non Controllato di quelli già presenti;
 - assegnare le categorie Material Trader (Raw/Manufactured/Encoded), Technology Broker
-  (Human/Guardian) e Interstellar Factor disponibili in ciascun sistema, leggendo le stazioni reali
+  (Human/Guardian) e Record Cleaner disponibili in ciascun sistema, leggendo le stazioni reali
   da Spansh;
 - lasciare invariati Capitale, sistemi di categorie non gestite dallo script (es. le tappe di
   spedizioni) e le coordinate di sistemi già presenti.

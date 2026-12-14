@@ -3,7 +3,7 @@ dati della mappa 3D in map/json_files/sistemi.json, in un'unica esecuzione,
 cosi che le due fonti non si disallineino piu' fra un aggiornamento e
 l'altro. Aggiorna Governo, Popolazione, Alleanza e Stato dei sistemi nella
 tabella; coordinate, stato Controllato/Non Controllato e categorie
-Material Trader/Technology Broker/Interstellar Factor nella mappa.
+Material Trader/Technology Broker/Record Cleaner nella mappa.
 
 Esecuzione ancora manuale (nessuno scheduling automatico e' stato deciso):
     python spansh_sync.py
@@ -59,7 +59,8 @@ CAT_NON_CONTROLLATO = 2
 CAT_STATUS_IDS = {0, 1, 2}  # 0 = Capitale, mai riassegnato da qui
 MATERIAL_TRADER_CAT = {"Raw": 3, "Manufactured": 4, "Encoded": 5}
 TECH_BROKER_CAT = {"Human": 7, "Guardian": 8}
-INTERSTELLAR_FACTOR_CAT = 6
+# Record Cleaner: ha preso il posto dell'Interstellar Factors (tolto dal gioco il 9 dicembre 2026).
+RECORD_CLEANER_CAT = 6
 CAT_EXTRA_IDS = {3, 4, 5, 6, 7, 8}
 
 
@@ -93,7 +94,7 @@ def fetch_all_presence_systems():
 
 def fetch_stations_for_systems(names, chunk_size=40):
     """Scarica tutte le stazioni dei sistemi indicati (serve per Material
-    Trader/Technology Broker/Interstellar Factor sulla mappa). Il filtro
+    Trader/Technology Broker/Record Cleaner sulla mappa). Il filtro
     ``system_name`` accetta piu' nomi insieme, quindi si procede a blocchi
     per contenere il numero di richieste."""
     stations = []
@@ -353,14 +354,14 @@ def sync_map(file_path, spansh_systems, stations):
         if s["cat"][0] in (CAT_CONTROLLATO, CAT_NON_CONTROLLATO) and s["name"].strip().lower() not in presence_names
     ]
 
-    # -- Material Trader / Technology Broker / Interstellar Factor ---------
+    # -- Material Trader / Technology Broker / Record Cleaner --------------
 
     computed_extra = {}
     for station in stations:
         sysname = station["system_name"]
         cats = computed_extra.setdefault(sysname, set())
-        if "Interstellar Factors Contact" in _station_service_names(station):
-            cats.add(INTERSTELLAR_FACTOR_CAT)
+        if "Record Cleaner" in _station_service_names(station):
+            cats.add(RECORD_CLEANER_CAT)
         tb = station.get("technology_broker")
         if tb in TECH_BROKER_CAT:
             cats.add(TECH_BROKER_CAT[tb])
@@ -393,7 +394,7 @@ def sync_map(file_path, spansh_systems, stations):
         json.dump(data, f, ensure_ascii=False, indent=4)
         f.write("\n")
 
-    cat_label = {3: "Raw", 4: "Manufactured", 5: "Encoded", 6: "Interstellar Factor",
+    cat_label = {3: "Raw", 4: "Manufactured", 5: "Encoded", 6: "Record Cleaner",
                  7: "Human Tech Broker", 8: "Guardian Tech Broker"}
 
     print(f"Sistemi aggiunti: {len(added)}")
@@ -403,7 +404,7 @@ def sync_map(file_path, spansh_systems, stations):
     for name, old, new in status_updated:
         label = {CAT_CONTROLLATO: "Controllato", CAT_NON_CONTROLLATO: "Non Controllato"}
         print(f"  ~ {name}: {label.get(old, old)} -> {label[new]}")
-    print(f"\nCategorie Material Trader/Technology Broker/Interstellar Factor aggiunte: {len(poi_added)}")
+    print(f"\nCategorie Material Trader/Technology Broker/Record Cleaner aggiunte: {len(poi_added)}")
     for name, cats in poi_added:
         print(f"  + {name}: {[cat_label[c] for c in cats]}")
     if poi_removed:
@@ -430,7 +431,7 @@ def main():
 
     print(f"\n== {MAP_PATH} ==")
     names = [s["name"] for s in spansh_systems]
-    print("Scarico le stazioni dei sistemi (Material Trader/Technology Broker/Interstellar Factor)...")
+    print("Scarico le stazioni dei sistemi (Material Trader/Technology Broker/Record Cleaner)...")
     stations = fetch_stations_for_systems(names)
     print(f"Trovate {len(stations)} stazioni.")
     sync_map(MAP_PATH, spansh_systems, stations)
