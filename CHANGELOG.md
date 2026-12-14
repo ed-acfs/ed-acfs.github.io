@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.10.1] - 2026-12-14 — Screenshot nella pagina Law & Disorder
+
+- `/law-and-disorder/` ha due screenshot ufficiali: "Criminal Status" (Unconfirmed Bounty Cleared) nella
+  sezione sulle Unconfirmed Bounty e "Criminal Starport" nella sezione sui sistemi Criminal e il BGS.
+
 ## [1.10.0] - 2026-12-14 — Law & Disorder nel menu Il Gioco e sul blog
 
 - Nuova pagina **`/law-and-disorder/`** (`about/law-and-disorder.md`), nello stesso stile di Vanguards e

@@ -14,6 +14,8 @@ Frontier lo aveva presentato nei Dev Log di settembre e ottobre 2026 con lo slog
 
 ## Unconfirmed Bounty: il crimine va scoperto
 
+<span class="image fit"><img src="/images/posts/law-and-disorder/criminal-status.jpg" alt="Il cockpit in Elite Dangerous Law & Disorder con l'avviso Unconfirmed Bounty Cleared dopo la fuga dalla scena del reato"></span>
+
 Fino a Law & Disorder ogni reato veniva registrato all'istante, come se una polizia onnisciente osservasse tutto. Ora un reato genera prima una **Unconfirmed Bounty (UCB)**, una taglia non confermata:
 
 - la UCB fa partire una chiamata di soccorso che richiama la sicurezza del sistema; l'entità della risposta dipende dal Crime Tier del comandante e dalla sua nave, la rapidità dal livello di sicurezza del sistema;
@@ -89,6 +91,8 @@ Per smuggler e pirati sono arrivati nuovi moduli:
 - **Emissions Sink Stabiliser** (interno opzionale, solo Copperhead): in silent running gli scudi restano attivi.
 
 ## Da Anarchy a Criminal: cosa cambia per il BGS
+
+<span class="image fit"><img src="/images/posts/law-and-disorder/criminal-starport.jpg" alt="Uno starport su un asteroide in un sistema criminale di Elite Dangerous Law & Disorder"></span>
 
 I sistemi abitati con governo **Anarchy** diventano **Criminal**; il nome Anarchy resta solo per i sistemi disabitati, ora detti **Un-Policed**, dove nessuno conferma le taglie. La sicurezza si estende ai valori negativi:
 
