@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.9.3] - 2026-12-14 — Mappa: il Record Cleaner al posto dell'Interstellar Factor
+
+- Con l'aggiornamento Law & Disorder del 9 dicembre 2026 il gioco ha tolto l'Interstellar Factors e ha
+  introdotto il **Record Cleaner**, che c'è solo in alcuni sistemi criminali. La categoria 6 della mappa
+  (stesso colore) ora si chiama Record Cleaner e `dati-aggiornati.js` legge il campo `record_cleaner` del
+  server e del `bgs.json` del Tool.
+- `sistemi.json` (la copia di riserva) non segna più l'Interstellar Factor nei 319 sistemi che l'avevano:
+  il 14 dicembre 2026 Spansh dà un Record Cleaner in un solo sistema nostro, Col 285 Sector ZV-M d7-48.
+- `spansh_sync.py` cerca il servizio "Record Cleaner" di Spansh.
+
 ## [1.9.2] - 2026-11-14 — robots.txt segnala la sitemap dell'ACFS BGS Tool
 
 - `robots.txt` ha una seconda riga `Sitemap:` verso `/acfs-bgs-tool/sitemap.xml`, la sitemap del Tool
