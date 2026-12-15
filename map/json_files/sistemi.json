@@ -414,7 +414,7 @@
                 "z": -43.6875
             },
             "cat": [
-                2
+                1
             ]
         },
         {
@@ -1072,6 +1072,17 @@
             ]
         },
         {
+            "name": "HIP 21496",
+            "coords": {
+                "x": -131.09375,
+                "y": 5.3125,
+                "z": -313.8125
+            },
+            "cat": [
+                1
+            ]
+        },
+        {
             "name": "HIP 2198",
             "coords": {
                 "x": -476.1875,
@@ -1404,6 +1415,17 @@
                 1
             ],
             "infos": "Il primo sistema interamente scelto, colonizzato e gestito dalla Flotta"
+        },
+        {
+            "name": "IC 2602 Sector CR-V c2-21",
+            "coords": {
+                "x": 350.375,
+                "y": -9.25,
+                "z": 161.0625
+            },
+            "cat": [
+                1
+            ]
         },
         {
             "name": "IC 2602 Sector LJ-P b6-5",
@@ -2534,6 +2556,39 @@
             ]
         },
         {
+            "name": "Musca Dark Region EB-X c1-21",
+            "coords": {
+                "x": 400.5,
+                "y": -47.625,
+                "z": 229.25
+            },
+            "cat": [
+                1
+            ]
+        },
+        {
+            "name": "Musca Dark Region EB-X c1-23",
+            "coords": {
+                "x": 388.9375,
+                "y": -44.1875,
+                "z": 223.25
+            },
+            "cat": [
+                1
+            ]
+        },
+        {
+            "name": "Musca Dark Region EX-R a5-1",
+            "coords": {
+                "x": 380.0625,
+                "y": -36.5,
+                "z": 213.96875
+            },
+            "cat": [
+                1
+            ]
+        },
+        {
             "name": "Musca Dark Region TP-V a3-2",
             "coords": {
                 "x": 366.53125,
@@ -2752,6 +2807,17 @@
             },
             "cat": [
                 1
+            ]
+        },
+        {
+            "name": "Rosette Sector DL-Y e0",
+            "coords": {
+                "x": 2355.21875,
+                "y": -182.21875,
+                "z": -4723.4375
+            },
+            "cat": [
+                2
             ]
         },
         {
@@ -3136,6 +3202,17 @@
                 "x": -198.59375,
                 "y": -114.0,
                 "z": -947.6875
+            },
+            "cat": [
+                1
+            ]
+        },
+        {
+            "name": "Synuefai MI-S b37-2",
+            "coords": {
+                "x": -456.03125,
+                "y": -156.34375,
+                "z": -255.9375
             },
             "cat": [
                 1
