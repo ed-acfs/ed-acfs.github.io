@@ -4,7 +4,7 @@ title: "Chi Siamo"
 description: Alto Comando Flotta Stellare è uno Squadrone di Elite Dangerous. Abbiamo una minor faction in game con oltre 250 sistemi controllati e abbiamo i biscotti
 datatable: true
 image: /images/social/acfs-social-1200x630.png
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 <style>
 .wrap-collapsible {
@@ -192,7 +192,7 @@ Governiamo su **31.033.525.139** abitanti
 |     | 2MASS J18181234-1649251      | Feudale       | 3.006.076 | Indipendente         | Non Controllato  |
 |     | 37 Geminorum                 | Dittatoriale  | 9.207.049.116 | Indipendente         | Non Controllato  |
 |     | 50 A2 Cancri                 | Democratico   | 425.614 | Indipendente         | Controllato      |
-|     | 71 Orionis                   | Democratico   | 398.691 | Indipendente         | Controllato      |
+|     | 71 Orionis                   | Democratico   | 398.735 | Indipendente         | Controllato      |
 |     | 74 K Orionis                 | Democratico   | 200.832 | Indipendente         | Controllato      |
 |     | Aldebaran                    | Democratico   | 15.000 | Indipendente         | Controllato      |
 |     | Alzirr                       | Democratico   | 2.198.074 | Indipendente         | Controllato      |
@@ -201,9 +201,9 @@ Governiamo su **31.033.525.139** abitanti
 |     | Ao Kang                      | Democratico   | 2.234.693.565 | Indipendente         | Controllato      |
 |     | Aravaci                      | Democratico   | 72.561 | Indipendente         | Controllato      |
 |     | BD+08 1303                   | Democratico   | 20.853.922 | Indipendente         | Controllato      |
-|     | BD+11 1163                   | Democratico   | 438.385 | Indipendente         | Controllato      |
+|     | BD+11 1163                   | Democratico   | 438.439 | Indipendente         | Controllato      |
 |     | BD+14 831                    | Democratico   | 105.603 | Indipendente         | Controllato      |
-|     | BD+21 717                    | Corporativo   | 248.270.941 | Imperiale            | Non Controllato  |
+|     | BD+21 717                    | Corporativo   | 248.850.177 | Imperiale            | Non Controllato  |
 |     | Bellapa                      | Democratico   | 24.191 | Indipendente         | Controllato      |
 |     | Betel                        | Democratico   | 396.317 | Indipendente         | Controllato      |
 |     | Bifrost                      | Democratico   | 100.003 | Indipendente         | Controllato      |
@@ -218,7 +218,7 @@ Governiamo su **31.033.525.139** abitanti
 |     | Col 285 Sector CD-F b13-1    | Democratico   | 59.918.054 | Indipendente         | Controllato      |
 |     | Col 285 Sector CD-F b13-2    | Democratico   | 36.824.148 | Indipendente         | Controllato      |
 |     | Col 285 Sector CD-F b13-3    | Democratico   | 2.397.372 | Indipendente         | Controllato      |
-|     | Col 285 Sector CF-Y b14-2    | Democratico   | 311.083 | Indipendente         | Controllato      |
+|     | Col 285 Sector CF-Y b14-2    | Democratico   | 311.407 | Indipendente         | Controllato      |
 |     | Col 285 Sector CY-E b13-2    | Democratico   | 90.188 | Indipendente         | Controllato      |
 |     | Col 285 Sector DN-A c14-8    | Democratico   | 381.602 | Indipendente         | Controllato      |
 |     | Col 285 Sector DN-A c14-9    | Democratico   | 118.198 | Indipendente         | Controllato      |
@@ -235,8 +235,8 @@ Governiamo su **31.033.525.139** abitanti
 |     | Col 285 Sector MY-Q c5-22    | Democratico   | 180.783 | Indipendente         | Controllato      |
 |     | Col 285 Sector NO-P c6-15    | Democratico   | 191.434 | Indipendente         | Controllato      |
 |     | Col 285 Sector NQ-H a12-1    | Democratico   | 784.968 | Indipendente         | Controllato      |
-|     | Col 285 Sector NR-E b27-2    | Democratico   | 5.047 | Indipendente         | Non Controllato  |
-|     | Col 285 Sector OO-P c6-5     | Democratico   | 200.267 | Indipendente         | Controllato      |
+|     | Col 285 Sector NR-E b27-2    | Democratico   | 32.296 | Indipendente         | Non Controllato  |
+|     | Col 285 Sector OO-P c6-5     | Democratico   | 200.370 | Indipendente         | Controllato      |
 |     | Col 285 Sector RD-R c5-6     | Confederato   | 149.070.634 | Indipendente         | Non Controllato  |
 |     | Col 285 Sector SR-P b20-11   | Dittatoriale  | 1.691.268 | Imperiale            | Non Controllato  |
 |     | Col 285 Sector SR-P b20-7    | Dittatoriale  | 4.464.616 | Imperiale            | Non Controllato  |
@@ -257,15 +257,15 @@ Governiamo su **31.033.525.139** abitanti
 |     | Dazbog                       | Democratico   | 220.076 | Indipendente         | Controllato      |
 |     | Dewikum                      | Democratico   | 83.688 | Indipendente         | Controllato      |
 |     | Dulerce                      | Democratico   | 287.191.965 | Indipendente         | Non Controllato  |
-|     | Elohim                       | Corporativo   | 2.251.468 | Federale             | Non Controllato  |
+|     | Elohim                       | Corporativo   | 2.253.081 | Federale             | Non Controllato  |
 |     | Ethli                        | Corporativo   | 159.949 | Imperiale            | Non Controllato  |
 |     | Euripus                      | Dittatoriale  | 38.572 | Indipendente         | Non Controllato  |
 |     | Flech                        | Democratico   | 1.450.039.884 | Indipendente         | Controllato      |
 |     | Fular                        | Democratico   | 5.006.129 | Indipendente         | Controllato      |
-|     | G 100-4                      | Dittatoriale  | 158.895 | Imperiale            | Non Controllato  |
+|     | G 100-4                      | Dittatoriale  | 158.942 | Imperiale            | Non Controllato  |
 |     | G 107-65                     | Dittatoriale  | 7.105 | Indipendente         | Non Controllato  |
 |     | G 108-26                     | Democratico   | 104.831 | Indipendente         | Controllato      |
-|     | G 85-36                      | Patronale     | 1.998.401 | Indipendente         | Non Controllato  |
+|     | G 85-36                      | Patronale     | 1.998.486 | Indipendente         | Non Controllato  |
 |     | G 87-16                      | Dittatoriale  | 4.794.262.989 | Indipendente         | Non Controllato  |
 |     | G 98-44                      | Democratico   | 4.328.269 | Indipendente         | Controllato      |
 |     | Galibi                       | Corporativo   | 2.011 | Federale             | Non Controllato  |
@@ -298,19 +298,19 @@ Governiamo su **31.033.525.139** abitanti
 |     | HIP 81768                    | Democratico   | 442.092 | Indipendente         | Controllato      |
 |     | HIP 866                      | Democratico   | 1.239.489 | Indipendente         | Non Controllato  |
 |     | HIP 96960                    | Democratico   | 3.502.011 | Indipendente         | Controllato      |
-|     | HR 2251                      | Corporativo   | 219.057 | Federale             | Non Controllato  |
-|     | Hyades Sector AB-M b8-5      | Corporativo   | 1.576.554 | Federale             | Non Controllato  |
-|     | Hyades Sector AR-K b9-2      | Democratico   | 95.398.112 | Indipendente         | Non Controllato  |
-|     | Hyades Sector CM-K b9-5      | Democratico   | 601.251 | Indipendente         | Controllato      |
-|     | Hyades Sector IH-V d2-98     | Democratico   | 48.061.909 | Indipendente         | Controllato      |
+|     | HR 2251                      | Corporativo   | 219.108 | Federale             | Non Controllato  |
+|     | Hyades Sector AB-M b8-5      | Corporativo   | 1.576.859 | Federale             | Non Controllato  |
+|     | Hyades Sector AR-K b9-2      | Democratico   | 96.372.792 | Indipendente         | Non Controllato  |
+|     | Hyades Sector CM-K b9-5      | Democratico   | 602.047 | Indipendente         | Controllato      |
+|     | Hyades Sector IH-V d2-98     | Democratico   | 48.073.533 | Indipendente         | Controllato      |
 |     | Hyades Sector IR-V c2-9      | Patronale     | 1.209.894 | Indipendente         | Non Controllato  |
 |     | Hyades Sector TK-M b8-3      | Democratico   | 1.997.490 | Indipendente         | Controllato      |
 |     | Hyades Sector VF-M b8-4      | Democratico   | 206.484 | Indipendente         | Controllato      |
-|     | Hyades Sector ZK-X c1-10     | Democratico   | 269.546.433 | Indipendente         | Controllato      |
+|     | Hyades Sector ZK-X c1-10     | Democratico   | 286.625.515 | Indipendente         | Controllato      |
 |     | Hyades Sector ZQ-K b9-0      | Democratico   | 797.381 | Indipendente         | Controllato      |
 |     | Hydrae Sector OD-S b4-4      | Corporativo   | 198.996 | Indipendente         | Non Controllato  |
 |     | Hydrae Sector QY-R b4-4      | Corporativo   | 318.398 | Indipendente         | Non Controllato  |
-|     | Iansan                       | Democratico   | 62.503.404 | Indipendente         | Controllato      |
+|     | Iansan                       | Democratico   | 62.506.941 | Indipendente         | Controllato      |
 |     | IC 2602 Sector CR-V c2-21    | Democratico   | 25.227 | Indipendente         | Controllato      |
 |     | IC 2602 Sector LJ-P b6-5     | Democratico   | 18.715 | Indipendente         | Controllato      |
 |     | IC 2602 Sector PP-N b7-1     | Democratico   | 10.042 | Indipendente         | Controllato      |
@@ -380,28 +380,28 @@ Governiamo su **31.033.525.139** abitanti
 |     | LHS 1743                     | Democratico   | 5.803.239 | Indipendente         | Controllato      |
 |     | LHS 1794                     | Democratico   | 70.688 | Indipendente         | Controllato      |
 |     | LHS 1803                     | Democratico   | 142.434 | Indipendente         | Non Controllato  |
-|     | LHS 1814                     | Dittatoriale  | 321.208 | Imperiale            | Non Controllato  |
+|     | LHS 1814                     | Dittatoriale  | 321.218 | Imperiale            | Non Controllato  |
 |     | LHS 1828                     | Democratico   | 398.487 | Indipendente         | Non Controllato  |
-|     | LHS 1838                     | Dittatoriale  | 199.288 | Indipendente         | Non Controllato  |
+|     | LHS 1838                     | Dittatoriale  | 199.296 | Indipendente         | Non Controllato  |
 |     | LHS 1857                     | Democratico   | 94.563 | Indipendente         | Controllato      |
-|     | LHS 1912                     | Dittatoriale  | 159.474 | Indipendente         | Non Controllato  |
+|     | LHS 1912                     | Dittatoriale  | 159.486 | Indipendente         | Non Controllato  |
 |     | LHS 1914                     | Dittatoriale  | 3.985.538.940 | Indipendente         | Non Controllato  |
 |     | LHS 1933                     | Democratico   | 53.263 | Indipendente         | Controllato      |
 |     | LHS 2027                     | Dittatoriale  | 239.187 | Indipendente         | Non Controllato  |
-|     | LHS 231                      | Dittatoriale  | 50.251.461 | Indipendente         | Non Controllato  |
+|     | LHS 231                      | Dittatoriale  | 50.255.177 | Indipendente         | Non Controllato  |
 |     | LHS 6103                     | Democratico   | 32.286 | Indipendente         | Controllato      |
 |     | LHS 6119                     | Dittatoriale  | 1.998.731 | Indipendente         | Non Controllato  |
 |     | Lowne 1                      | Patronale     | 62.137 | Indipendente         | Non Controllato  |
 |     | LP 254-26                    | Dittatoriale  | 18.448.576 | Indipendente         | Non Controllato  |
 |     | LP 302-22                    | Democratico   | 2.605.486.126 | Indipendente         | Controllato      |
-|     | LP 307-8                     | Democratico   | 1.598.367 | Indipendente         | Controllato      |
+|     | LP 307-8                     | Democratico   | 1.598.431 | Indipendente         | Controllato      |
 |     | LP 308-10                    | Dittatoriale  | 92.860 | Indipendente         | Non Controllato  |
 |     | LP 366-45                    | Dittatoriale  | 159.378 | Indipendente         | Non Controllato  |
 |     | LP 421-7                     | Dittatoriale  | 39.876 | Indipendente         | Non Controllato  |
 |     | LP 5-110                     | Democratico   | 1.637.701 | Indipendente         | Controllato      |
 |     | LP 542-33                    | Democratico   | 619.763 | Indipendente         | Controllato      |
 |     | LTT 12033                    | Democratico   | 158.829 | Indipendente         | Controllato      |
-|     | LTT 12193                    | Dittatoriale  | 2.197.364 | Indipendente         | Non Controllato  |
+|     | LTT 12193                    | Dittatoriale  | 2.197.504 | Indipendente         | Non Controllato  |
 |     | LTT 17868                    | Democratico   | 166.557 | Indipendente         | Controllato      |
 |     | LTT 2545                     | Democratico   | 39.122 | Indipendente         | Controllato      |
 |     | Lumbla                       | Democratico   | 6.728.766 | Indipendente         | Controllato      |
@@ -413,7 +413,7 @@ Governiamo su **31.033.525.139** abitanti
 |     | Mirdi                        | Democratico   | 132.024 | Indipendente         | Controllato      |
 |     | Misir                        | Corporativo   | 6.245.022 | Federale             | Non Controllato  |
 |     | Morinbath                    | Democratico   | 94.434 | Indipendente         | Controllato      |
-|     | Musca Dark Region EB-X c1-21 | Democratico   | 10.017 | Indipendente         | Controllato      |
+|     | Musca Dark Region EB-X c1-21 | Democratico   | 60.695 | Indipendente         | Controllato      |
 |     | Musca Dark Region EB-X c1-23 | Nessuno       | 0 | -                    | Controllato      |
 |     | Musca Dark Region EX-R a5-1  | Nessuno       | 0 | -                    | Controllato      |
 |     | Musca Dark Region HW-W c1-15 | Nessuno       | 0 | -                    | Controllato      |
@@ -429,28 +429,29 @@ Governiamo su **31.033.525.139** abitanti
 |     | Ninmah                       | Democratico   | 5.326.478.276 | Indipendente         | Non Controllato  |
 |     | NLTT 16391                   | Democratico   | 2.916.824 | Indipendente         | Controllato      |
 |     | NLTT 18561                   | Democratico   | 30.668.460 | Indipendente         | Controllato      |
-|     | NLTT 19088                   | Democratico   | 873.641 | Indipendente         | Non Controllato  |
+|     | NLTT 19088                   | Democratico   | 873.800 | Indipendente         | Non Controllato  |
 |     | Opila                        | Corporativo   | 3.300.604.153 | Federale             | Non Controllato  |
 |     | OU Geminorum                 | Dittatoriale  | 7.781.945.847 | Indipendente         | Non Controllato  |
 |     | Pechua                       | Democratico   | 6.369 | Indipendente         | Non Controllato  |
 |     | Pegasi Sector ER-V b2-1      | Communism     | 126.445.752 | Indipendente         | Non Controllato  |
-|     | Pinyin                       | Corporativo   | 219.817 | Federale             | Non Controllato  |
-|     | Psi-5 Aurigae                | Dittatoriale  | 2.200.797 | Indipendente         | Non Controllato  |
+|     | Pinyin                       | Corporativo   | 219.856 | Federale             | Non Controllato  |
+|     | Psi-5 Aurigae                | Dittatoriale  | 2.200.838 | Indipendente         | Non Controllato  |
 |     | Pularungu                    | Democratico   | 4.432.008 | Indipendente         | Controllato      |
 |     | Puppis Sector WO-A b3        | Democratico   | 28.616.255 | Indipendente         | Non Controllato  |
 |     | Ragapajo                     | Democratico   | 1.625.838.868 | Indipendente         | Controllato      |
 |     | Rosette Sector DL-Y e0       | Anarchico     | 27.316 | Indipendente         | Non Controllato  |
-|     | Ross 45                      | Democratico   | 159.442 | Indipendente         | Controllato      |
-|     | Ross 49                      | Democratico   | 2.525.548 | Indipendente         | Controllato      |
+|     | Ross 45                      | Democratico   | 159.483 | Indipendente         | Controllato      |
+|     | Ross 49                      | Democratico   | 2.525.928 | Indipendente         | Controllato      |
 |     | Ross 878                     | Dittatoriale  | 11.013.393 | Indipendente         | Non Controllato  |
 |     | Ryujingit                    | Democratico   | 34.255 | Indipendente         | Controllato      |
 |     | Sairre                       | Teocratico    | 2.719.912 | Indipendente         | Non Controllato  |
 |     | Senoni                       | Democratico   | 763.154.277 | Indipendente         | Controllato      |
 |     | Sete                         | Democratico   | 3.174.218 | Indipendente         | Controllato      |
-|     | Sharru Sector AK-A b4        | Democratico   | 159.244 | Indipendente         | Controllato      |
+|     | Sharru Sector AK-A b4        | Democratico   | 159.268 | Indipendente         | Controllato      |
 |     | Shibboleth                   | Dittatoriale  | 216.262 | Indipendente         | Non Controllato  |
 |     | Skang                        | Democratico   | 119.753 | Indipendente         | Controllato      |
 |     | Skuta                        | Democratico   | 84.970 | Indipendente         | Controllato      |
+|     | Soul Sector HR-W d1-58       | Anarchico     | 767.070 | Indipendente         | Non Controllato  |
 |     | SPOCS 253                    | Democratico   | 1.155.984.689 | Indipendente         | Controllato      |
 |     | Susanoo                      | Democratico   | 2.644 | Indipendente         | Controllato      |
 |     | Suyarang                     | Democratico   | 31.208.467 | Indipendente         | Controllato      |
@@ -512,31 +513,31 @@ Governiamo su **31.033.525.139** abitanti
 |     | Synuefe GT-H b43-4           | Corporativo   | 90.112 | Federale             | Non Controllato  |
 |     | Tamalhikas                   | Democratico   | 3.756.266 | Indipendente         | Controllato      |
 |     | Tao Ti                       | Democratico   | 3.551.128 | Indipendente         | Controllato      |
-|     | Tascheter Sector AA-Z b2     | Democratico   | 287.393 | Indipendente         | Controllato      |
-|     | Tascheter Sector AA-Z b4     | Corporativo   | 1.610.716 | Federale             | Non Controllato  |
+|     | Tascheter Sector AA-Z b2     | Democratico   | 287.729 | Indipendente         | Controllato      |
+|     | Tascheter Sector AA-Z b4     | Corporativo   | 1.635.777 | Federale             | Non Controllato  |
 |     | Tascheter Sector BL-O a6-1   | Corporativo   | 159.391 | Federale             | Non Controllato  |
-|     | Tascheter Sector CQ-Y c21    | Corporativo   | 1.621.146 | Federale             | Non Controllato  |
-|     | Tascheter Sector DG-X b1-3   | Dittatoriale  | 159.654 | Imperiale            | Non Controllato  |
-|     | Tascheter Sector DG-X b1-4   | Democratico   | 319.010 | Indipendente         | Non Controllato  |
+|     | Tascheter Sector CQ-Y c21    | Corporativo   | 1.623.828 | Federale             | Non Controllato  |
+|     | Tascheter Sector DG-X b1-3   | Dittatoriale  | 159.788 | Imperiale            | Non Controllato  |
+|     | Tascheter Sector DG-X b1-4   | Democratico   | 319.042 | Indipendente         | Non Controllato  |
 |     | Tascheter Sector DL-Y d120   | Corporativo   | 219.858 | Federale             | Non Controllato  |
 |     | Tascheter Sector DV-Y a0     | Democratico   | 208.312 | Indipendente         | Controllato      |
 |     | Tascheter Sector EG-X b1-1   | Democratico   | 209.554.806 | Indipendente         | Controllato      |
-|     | Tascheter Sector EG-X b1-5   | Democratico   | 2.196.751 | Indipendente         | Controllato      |
+|     | Tascheter Sector EG-X b1-5   | Democratico   | 2.196.982 | Indipendente         | Controllato      |
 |     | Tascheter Sector EV-Y a4     | Democratico   | 6.244.191 | Indipendente         | Controllato      |
 |     | Tascheter Sector FB-X b1-4   | Democratico   | 47.692.146 | Indipendente         | Controllato      |
 |     | Tascheter Sector FB-X b1-6   | Democratico   | 398.733 | Indipendente         | Controllato      |
 |     | Tascheter Sector FB-X b1-7   | Corporativo   | 158.155 | Imperiale            | Non Controllato  |
-|     | Tascheter Sector FG-X b1-1   | Democratico   | 59.939.482 | Indipendente         | Controllato      |
+|     | Tascheter Sector FG-X b1-1   | Democratico   | 59.943.100 | Indipendente         | Controllato      |
 |     | Tascheter Sector FG-X b1-2   | Democratico   | 1.598.903 | Indipendente         | Controllato      |
-|     | Tascheter Sector FG-X b1-6   | Democratico   | 201.199 | Indipendente         | Controllato      |
+|     | Tascheter Sector FG-X b1-6   | Democratico   | 201.237 | Indipendente         | Controllato      |
 |     | Tascheter Sector GB-X b1-5   | Democratico   | 200.318 | Indipendente         | Controllato      |
-|     | Tascheter Sector HM-V b2-2   | Democratico   | 1.596.737 | Indipendente         | Controllato      |
+|     | Tascheter Sector HM-V b2-2   | Democratico   | 1.596.822 | Indipendente         | Controllato      |
 |     | Tascheter Sector HM-V b2-3   | Democratico   | 159.294 | Indipendente         | Controllato      |
-|     | Tascheter Sector HM-V b2-4   | Dittatoriale  | 318.773 | Indipendente         | Non Controllato  |
-|     | Tascheter Sector HM-V b2-5   | Dittatoriale  | 389.958.734 | Indipendente         | Non Controllato  |
-|     | Tascheter Sector IM-V b2-3   | Corporativo   | 319.707 | Federale             | Non Controllato  |
+|     | Tascheter Sector HM-V b2-4   | Dittatoriale  | 318.814 | Indipendente         | Non Controllato  |
+|     | Tascheter Sector HM-V b2-5   | Dittatoriale  | 389.977.517 | Indipendente         | Non Controllato  |
+|     | Tascheter Sector IM-V b2-3   | Corporativo   | 319.753 | Federale             | Non Controllato  |
 |     | Tascheter Sector IM-V b2-6   | Dittatoriale  | 398.679 | Indipendente         | Non Controllato  |
-|     | Tascheter Sector LH-V a2-1   | Democratico   | 398.336 | Indipendente         | Controllato      |
+|     | Tascheter Sector LH-V a2-1   | Democratico   | 398.584 | Indipendente         | Controllato      |
 |     | Tascheter Sector LH-V b2-8   | Corporativo   | 74.414.386 | Federale             | Non Controllato  |
 |     | Tascheter Sector LS-T a3-3   | Democratico   | 286.400 | Indipendente         | Controllato      |
 |     | Tascheter Sector OS-T a3-0   | Democratico   | 60.244.106 | Indipendente         | Non Controllato  |
@@ -544,38 +545,38 @@ Governiamo su **31.033.525.139** abitanti
 |     | Tascheter Sector OS-T a3-4   | Democratico   | 199.247 | Federale             | Non Controllato  |
 |     | Tascheter Sector OS-T a3-5   | Democratico   | 556.650.108 | Indipendente         | Controllato      |
 |     | Tascheter Sector QN-T a3-1   | Democratico   | 2.059.146 | Indipendente         | Controllato      |
-|     | Tascheter Sector VE-Q a5-1   | Democratico   | 604.965 | Indipendente         | Controllato      |
-|     | Tascheter Sector VE-Q a5-2   | Corporativo   | 2.011.208 | Federale             | Non Controllato  |
-|     | Tascheter Sector ZZ-Y b1     | Democratico   | 1.296.324 | Indipendente         | Non Controllato  |
-|     | Tascheter Sector ZZ-Y b4     | Democratico   | 144.475 | Indipendente         | Non Controllato  |
+|     | Tascheter Sector VE-Q a5-1   | Democratico   | 605.027 | Indipendente         | Controllato      |
+|     | Tascheter Sector VE-Q a5-2   | Corporativo   | 2.011.267 | Federale             | Non Controllato  |
+|     | Tascheter Sector ZZ-Y b1     | Democratico   | 1.309.203 | Indipendente         | Non Controllato  |
+|     | Tascheter Sector ZZ-Y b4     | Democratico   | 144.935 | Indipendente         | Non Controllato  |
 |     | Tastis                       | Democratico   | 44.656 | Indipendente         | Controllato      |
 |     | Timocani                     | Democratico   | 85.801 | Indipendente         | Controllato      |
 |     | Tirnitz                      | Democratico   | 438.870 | Indipendente         | Controllato      |
 |     | Tomas                        | Democratico   | 22.328 | Indipendente         | Controllato      |
 |     | Toog                         | Corporativo   | 41.205 | Federale             | Non Controllato  |
 |     | Trianguli Sector AB-W a2-3   | Corporativo   | 131.967.556 | Federale             | Non Controllato  |
-|     | Trianguli Sector BG-X b1-5   | Democratico   | 50.362.147 | Indipendente         | Non Controllato  |
+|     | Trianguli Sector BG-X b1-5   | Democratico   | 50.372.387 | Indipendente         | Non Controllato  |
 |     | Trianguli Sector BQ-Y c15    | Corporativo   | 212.596 | Federale             | Non Controllato  |
-|     | Trianguli Sector BQ-Y c18    | Democratico   | 797.762 | Indipendente         | Controllato      |
+|     | Trianguli Sector BQ-Y c18    | Democratico   | 797.788 | Indipendente         | Controllato      |
 |     | Trianguli Sector CG-X b1-6   | Democratico   | 1.593.361 | Indipendente         | Controllato      |
-|     | Trianguli Sector CG-X b1-7   | Corporativo   | 52.055.475 | Federale             | Non Controllato  |
-|     | Trianguli Sector DL-Y c15    | Corporativo   | 436.425 | Federale             | Non Controllato  |
+|     | Trianguli Sector CG-X b1-7   | Corporativo   | 52.076.849 | Federale             | Non Controllato  |
+|     | Trianguli Sector DL-Y c15    | Corporativo   | 436.465 | Federale             | Non Controllato  |
 |     | Trianguli Sector FC-U a3-2   | Democratico   | 199.879 | Indipendente         | Controllato      |
-|     | Trianguli Sector FH-U a3-3   | Democratico   | 2.004.558 | Indipendente         | Controllato      |
-|     | Trianguli Sector FM-V b2-6   | Democratico   | 48.667.260 | Indipendente         | Non Controllato  |
+|     | Trianguli Sector FH-U a3-3   | Democratico   | 2.004.617 | Indipendente         | Controllato      |
+|     | Trianguli Sector FM-V b2-6   | Democratico   | 48.671.187 | Indipendente         | Non Controllato  |
 |     | Trianguli Sector GH-U a3-0   | Democratico   | 12.274.776 | Indipendente         | Controllato      |
 |     | Trianguli Sector GH-U a3-1   | Democratico   | 138.151.563 | Indipendente         | Controllato      |
 |     | Trianguli Sector GH-U a3-2   | Democratico   | 397.509 | Indipendente         | Non Controllato  |
 |     | Trianguli Sector GM-V b2-4   | Corporativo   | 3.147.316 | Federale             | Non Controllato  |
-|     | Trianguli Sector GM-V b2-5   | Democratico   | 846.755 | Indipendente         | Controllato      |
+|     | Trianguli Sector GM-V b2-5   | Democratico   | 880.308 | Indipendente         | Controllato      |
 |     | Trianguli Sector GM-V b2-6   | Corporativo   | 37.160 | Indipendente         | Non Controllato  |
 |     | Trianguli Sector HH-U a3-2   | Democratico   | 47.117.100 | Indipendente         | Non Controllato  |
-|     | Trianguli Sector HM-V b2-3   | Democratico   | 159.396 | Indipendente         | Non Controllato  |
+|     | Trianguli Sector HM-V b2-3   | Democratico   | 159.422 | Indipendente         | Non Controllato  |
 |     | Trianguli Sector II-S a4-4   | Democratico   | 2.200.659 | Indipendente         | Controllato      |
-|     | Trianguli Sector KN-S a4-0   | Patronale     | 107.986.581 | Imperiale            | Non Controllato  |
-|     | Trianguli Sector KN-S a4-2   | Patronale     | 403.545 | Imperiale            | Non Controllato  |
+|     | Trianguli Sector KN-S a4-0   | Patronale     | 108.000.432 | Imperiale            | Non Controllato  |
+|     | Trianguli Sector KN-S a4-2   | Patronale     | 403.671 | Imperiale            | Non Controllato  |
 |     | Trianguli Sector LT-Q a5-0   | Corporativo   | 389.889.084 | Federale             | Non Controllato  |
-|     | Trianguli Sector NO-Q a5-3   | Corporativo   | 47.659.492 | Indipendente         | Non Controllato  |
+|     | Trianguli Sector NO-Q a5-3   | Corporativo   | 47.665.957 | Indipendente         | Non Controllato  |
 |     | UBV 6193                     | Dittatoriale  | 200.197 | Indipendente         | Non Controllato  |
 |     | V0502 Ophiuchii              | Democratico   | 198.091 | Indipendente         | Controllato      |
 |     | V1402 Orionis                | Corporativo   | 157.159 | Federale             | Non Controllato  |
@@ -591,11 +592,11 @@ Governiamo su **31.033.525.139** abitanti
 |     | Wredguia MI-S b31-1          | Democratico   | 185.166 | Indipendente         | Controllato      |
 |     | Wredguia PA-Y c14-8          | Democratico   | 49.746.447 | Indipendente         | Controllato      |
 |     | Wredguia PA-Y c14-9          | Democratico   | 980.160 | Indipendente         | Controllato      |
-|     | Wredguia QO-Q b32-1          | Democratico   | 54.374.809 | Indipendente         | Controllato      |
+|     | Wredguia QO-Q b32-1          | Democratico   | 57.063.134 | Indipendente         | Controllato      |
 |     | Wredguia QO-Q b32-3          | Democratico   | 332.185 | Indipendente         | Controllato      |
 |     | Wredguia RO-Q b32-0          | Democratico   | 83.180 | Indipendente         | Controllato      |
 |     | Wredguia SX-L d7-87          | Corporativo   | 388.730 | Indipendente         | Non Controllato  |
-|     | Wredguia SZ-O b33-1          | Democratico   | 116.263 | Indipendente         | Controllato      |
+|     | Wredguia SZ-O b33-1          | Democratico   | 158.019 | Indipendente         | Controllato      |
 |     | Wredguia SZ-O b33-2          | Democratico   | 1.106.771 | Indipendente         | Controllato      |
 |     | Wredguia UU-O b33-4          | Democratico   | 190.560 | Indipendente         | Controllato      |
 |     | Wredguia VX-L d7-19          | Democratico   | 243.757 | Indipendente         | Controllato      |
@@ -609,10 +610,10 @@ Governiamo su **31.033.525.139** abitanti
 |     | Yggdrajang                   | Democratico   | 88.567 | Indipendente         | Controllato      |
 |     | Yin Sector CV-Y b1           | Dittatoriale  | 2.502.848 | Indipendente         | Non Controllato  |
 |     | Yin Sector CV-Y b4           | Democratico   | 49.955.842 | Indipendente         | Controllato      |
-|     | Yin Sector EQ-Y b3           | Democratico   | 1.757.221 | Indipendente         | Controllato      |
+|     | Yin Sector EQ-Y b3           | Democratico   | 1.757.287 | Indipendente         | Controllato      |
 |     | Yin Sector EQ-Y b4           | Democratico   | 317.585 | Indipendente         | Controllato      |
-|     | Yin Sector WO-A b1           | Corporativo   | 2.001.138 | Federale             | Non Controllato  |
-|     | Yin Sector XZ-Y b2           | Teocratico    | 1.998.619 | Indipendente         | Non Controllato  |
+|     | Yin Sector WO-A b1           | Corporativo   | 2.001.358 | Federale             | Non Controllato  |
+|     | Yin Sector XZ-Y b2           | Teocratico    | 1.998.772 | Indipendente         | Non Controllato  |
 |     | Yin Sector YJ-A c16          | Dittatoriale  | 219.284 | Indipendente         | Non Controllato  |
 |     | Zandu                        | Democratico   | 11.105.861 | Indipendente         | Controllato      |
 |     | Zeta Cassiopeiae             | Democratico   | 2.219.883 | Indipendente         | Controllato      |
@@ -625,9 +626,12 @@ Governiamo su **31.033.525.139** abitanti
   <div class="collapsible-content">
     <div class="content-inner">
       <ul>
+          <li>26 Dicembre 3312: Il CMDR <b>Habbanero</b> colonizza <b>Soul Sector HR-W d1-58</b>, a circa 7.450 LY da Wong Sher: è il sistema più remoto fra tutti quelli in cui la Flotta è presente</li>
           <li>24 Dicembre 3312: Colonizziamo <b>Musca Dark Region HW-W c1-15</b> e completiamo la <a href="/blog/the-musca-highway/">Musca Highway</a>, il ponte di dodici sistemi ideato dal Vice Ammiraglio <b>Gabolander</b></li>
+          <li>20 Dicembre 3312: Prendiamo il controllo di <b>Tascheter Sector HM-V b2-2</b>, con quasi 1,6 milioni di abitanti, vincendo l'elezione 4-2</li>
           <li>16 Dicembre 3312: Riprendiamo il controllo di <b>Col 285 Sector CF-Y b14-2</b></li>
-          <li>15 Dicembre 3312: Il CMDR <b>Habbanero</b> colonizza <b>Rosette Sector DL-Y e0</b>, a oltre 5.200 LY da Wong Sher: è il sistema più remoto fra tutti quelli in cui la Flotta è presente</li>
+          <li>15 Dicembre 3312: Il CMDR <b>Habbanero</b> colonizza <b>Rosette Sector DL-Y e0</b>, a oltre 5.200 LY da Wong Sher</li>
+          <li>11 Dicembre 3312: Prendiamo il controllo di <b>Hyades Sector ZK-X c1-10</b>, con oltre 286 milioni di abitanti</li>
           <li>04 Dicembre 3312: Approdiamo su <b>LBN 623 Sector HW-N b6-2</b> con un'espansione, sistema teocratico indipendente con oltre 94 mila abitanti, per ora non sotto il nostro controllo</li>
           <li>04 Dicembre 3312: Colonizziamo <b>Wregoe AD-Z c27-45</b></li>
           <li>28 Novembre 3312: Colonizziamo <b>Synuefai VE-Y b34-2</b></li>
