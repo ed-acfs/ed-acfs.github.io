@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.10.2] - 2026-12-27 — `spansh_sync.py`: prima il server dello Squadrone, poi Spansh
+
+- Lo script legge tabella e mappa dal server dello Squadrone (`/v1/site`), che tiene per ogni sistema il dato
+  più recente fra EDDN, BGS-Tally e Spansh. Passa a Spansh solo se il server non risponde, e lo segnala.
+- Prima leggeva solo Spansh: il 27 dicembre 2026 dava per perso Hyades Sector ZK-X c1-10, nostro dall'11
+  dicembre, perché lì Spansh era fermo al giorno 10.
+
 ## [1.10.1] - 2026-12-14 — Screenshot nella pagina Law & Disorder
 
 - `/law-and-disorder/` ha due screenshot ufficiali: "Criminal Status" (Unconfirmed Bounty Cleared) nella
