@@ -105,13 +105,14 @@ Record Cleaner; aggiunge i sistemi nuovi e toglie quelli in cui la Flotta non è
 Per tenere sincronizzati con la presenza reale di **Flotta Stellare** sia la tabella sistemi nella
 pagina **about/index.md** sia i dati della **mappa 3D** (`map/json_files/sistemi.json`) è disponibile
 lo script Python `spansh_sync.py` nella root del repository. In un'unica esecuzione, con un solo
-fetch condiviso, usa l'API pubblica (non ufficiale) di [Spansh](https://spansh.co.uk/) — non serve
-alcuna API key — per:
+fetch condiviso, legge **prima il server dello Squadrone** (`https://api.flottastellare.it/v1/site`) e,
+solo se non risponde, l'API pubblica (non ufficiale) di [Spansh](https://spansh.co.uk/), segnalandolo.
+Non serve alcuna API key. Serve per:
 
 **Tabella sistemi (`about/index.md`)**
 - aggiungere le righe dei sistemi mancanti (in ordine alfabetico), con Governo, Popolazione, Alleanza e
   Stato già compilati;
-- aggiornare Governo, Popolazione, Alleanza e Stato delle righe già presenti quando il dato su Spansh è
+- aggiornare Governo, Popolazione, Alleanza e Stato delle righe già presenti quando il dato della fonte è
   cambiato rispetto al file (il BGS si muove: un sistema può passare da Controllato a Non Controllato,
   cambiare governo, ecc.);
 - aggiornare in automatico il campo `last_modified_at` nel front matter con la data odierna;
@@ -122,12 +123,12 @@ alcuna API key — per:
 - aggiungere i sistemi mancanti, con coordinate reali;
 - aggiornare lo stato Controllato/Non Controllato di quelli già presenti;
 - assegnare le categorie Material Trader (Raw/Manufactured/Encoded), Technology Broker
-  (Human/Guardian) e Record Cleaner disponibili in ciascun sistema, leggendo le stazioni reali
-  da Spansh;
+  (Human/Guardian) e Record Cleaner disponibili in ciascun sistema, dai servizi delle stazioni
+  (dati di Spansh, letti tramite il server);
 - lasciare invariati Capitale, sistemi di categorie non gestite dallo script (es. le tappe di
   spedizioni) e le coordinate di sistemi già presenti.
 
-Le righe/sistemi già presenti nei file ma non trovati su Spansh (es. sistemi visitati ma non ancora
+Le righe/sistemi già presenti nei file ma non trovati nella fonte (es. sistemi visitati ma non ancora
 presenti nei dump pubblici) vengono lasciati invariati, non cancellati.
 
 > Lo script `edsm_fetcher.py`, basato sull'API di EDSM, è stato sostituito da `spansh_sync.py` perché

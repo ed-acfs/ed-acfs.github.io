@@ -1,4 +1,4 @@
-"""Sincronizza con Spansh sia la tabella sistemi in about/index.md sia i
+"""Sincronizza sia la tabella sistemi in about/index.md sia i
 dati della mappa 3D in map/json_files/sistemi.json, in un'unica esecuzione,
 cosi che le due fonti non si disallineino piu' fra un aggiornamento e
 l'altro. Aggiorna Governo, Popolazione, Alleanza e Stato dei sistemi nella
@@ -8,16 +8,22 @@ Material Trader/Technology Broker/Record Cleaner nella mappa.
 Esecuzione ancora manuale (nessuno scheduling automatico e' stato deciso):
     python spansh_sync.py
 
-Usa l'API pubblica (non ufficiale) di Spansh, non richiede API key.
+Fonti, in quest'ordine (regola dello Squadrone: prima la nostra API, poi Spansh):
+1. il server dello Squadrone (https://api.flottastellare.it/v1/site), che unisce
+   EDDN, BGS-Tally e Spansh e tiene, sistema per sistema, il dato piu' recente;
+2. Spansh, solo se il server non risponde o risponde senza sistemi.
+Nessuna delle due richiede una API key. Per Spansh (API non ufficiale),
 https://github.com/EDCD/EDDI/issues/2327 documenta gli endpoint.
 """
 
 import json
+import os
 import re
 from datetime import date
 
 import requests
 
+API_URL = os.environ.get("ACFS_SITE_API", "https://api.flottastellare.it/v1/site")
 SEARCH_URL = "https://spansh.co.uk/api/systems/search"
 STATIONS_URL = "https://spansh.co.uk/api/stations/search"
 FACTION_NAME = "Flotta Stellare"
@@ -65,7 +71,35 @@ CAT_EXTRA_IDS = {3, 4, 5, 6, 7, 8}
 
 
 # ---------------------------------------------------------------------------
-# Fetch condiviso da Spansh
+# Prima fonte: il server dello Squadrone
+# ---------------------------------------------------------------------------
+
+def fetch_from_api():
+    """Ritorna (sistemi, categorie) dal server. I sistemi hanno gli stessi
+    campi usati per Spansh; le categorie sono gli id della mappa per nome."""
+    response = requests.get(API_URL, headers={"User-Agent": USER_AGENT}, timeout=30)
+    response.raise_for_status()
+    data = response.json()
+    systems, extra = [], {}
+    for s in data["systems"]:
+        if not s["present"] or s["x"] is None:
+            continue
+        systems.append({**s, "controlling_minor_faction": s["controlling_faction"]})
+        services = s["services"]
+        cats = {MATERIAL_TRADER_CAT[t] for t in services["material_trader"] if t in MATERIAL_TRADER_CAT}
+        cats |= {TECH_BROKER_CAT[t] for t in services["technology_broker"] if t in TECH_BROKER_CAT}
+        if services["record_cleaner"]:
+            cats.add(RECORD_CLEANER_CAT)
+        extra[s["name"]] = cats
+    if not systems:
+        raise ValueError("nessun sistema nella risposta")
+    fresher = sum(s["source"] == "eddn" for s in systems)
+    print(f"Dati del server del {data['generated_at']}: {fresher} sistemi piu' recenti di Spansh.")
+    return systems, extra
+
+
+# ---------------------------------------------------------------------------
+# Seconda fonte: Spansh
 # ---------------------------------------------------------------------------
 
 def fetch_all_presence_systems():
@@ -114,6 +148,44 @@ def fetch_stations_for_systems(names, chunk_size=40):
                 break
             page += 1
     return stations
+
+
+def _station_service_names(station):
+    return {d["name"] if isinstance(d, dict) else d for d in (station.get("services") or [])}
+
+
+def categories_from_stations(stations):
+    """Categorie della mappa (id) per nome del sistema, dalle stazioni di Spansh."""
+    computed_extra = {}
+    for station in stations:
+        cats = computed_extra.setdefault(station["system_name"], set())
+        if "Record Cleaner" in _station_service_names(station):
+            cats.add(RECORD_CLEANER_CAT)
+        tb = station.get("technology_broker")
+        if tb in TECH_BROKER_CAT:
+            cats.add(TECH_BROKER_CAT[tb])
+        mt = station.get("material_trader")
+        if mt in MATERIAL_TRADER_CAT:
+            cats.add(MATERIAL_TRADER_CAT[mt])
+    return computed_extra
+
+
+def fetch_from_spansh():
+    """Ritorna (sistemi, categorie) da Spansh, come fetch_from_api()."""
+    systems = fetch_all_presence_systems()
+    print("Scarico le stazioni dei sistemi (Material Trader/Technology Broker/Record Cleaner)...")
+    stations = fetch_stations_for_systems([s["name"] for s in systems])
+    print(f"Trovate {len(stations)} stazioni.")
+    return systems, categories_from_stations(stations)
+
+
+def fetch_systems():
+    """Prima il server dello Squadrone, poi Spansh. Ritorna (fonte, sistemi, categorie)."""
+    try:
+        return ("server ACFS", *fetch_from_api())
+    except (requests.RequestException, ValueError, KeyError, TypeError) as err:
+        print(f"ATTENZIONE: server ACFS non disponibile ({err}). Uso Spansh, che puo' essere piu' vecchio.")
+    return ("Spansh", *fetch_from_spansh())
 
 
 # ---------------------------------------------------------------------------
@@ -165,7 +237,7 @@ def update_total_population(content, total):
 
 def fields_from_system(system):
     """Ritorna (governo, popolazione, alleanza, stato) in italiano per un
-    record restituito da Spansh."""
+    record del server o di Spansh."""
     government = GOVERNMENT_IT.get(system.get("government"), system.get("government") or "Nessuno")
     allegiance = ALLEGIANCE_IT.get(system.get("allegiance"), "-")
     population = format_population(system.get("population"))
@@ -181,7 +253,7 @@ def format_row(row, crown_cell):
     )
 
 
-def sync_about(file_path, spansh_systems):
+def sync_about(file_path, fleet_systems):
     with open(file_path, "r", encoding="utf-8") as f:
         content = f.read()
 
@@ -229,7 +301,7 @@ def sync_about(file_path, spansh_systems):
 
     by_name = {r["name"].lower(): r for r in rows}
 
-    spansh_names = {s["name"].lower() for s in spansh_systems}
+    source_names = {s["name"].lower() for s in fleet_systems}
     field_labels = [
         ("government", "Governo"),
         ("population", "Popolazione"),
@@ -239,7 +311,7 @@ def sync_about(file_path, spansh_systems):
 
     added = 0
     updated = 0
-    for system in spansh_systems:
+    for system in fleet_systems:
         government, population, allegiance, status = fields_from_system(system)
         new_values = {
             "government": government,
@@ -269,7 +341,7 @@ def sync_about(file_path, spansh_systems):
             existing.update(new_values)
             updated += 1
 
-    not_found = [r["name"] for r in rows if r["name"].lower() not in spansh_names]
+    not_found = [r["name"] for r in rows if r["name"].lower() not in source_names]
 
     rows.sort(key=lambda r: (0 if r["is_crown"] else 1, r["name"].casefold()))
 
@@ -298,7 +370,7 @@ def sync_about(file_path, spansh_systems):
     print(f"Popolazione totale sistemi Controllato: {format_population(total_population)}")
     if not_found:
         print(
-            f"{len(not_found)} sistemi in tabella non risultano su Spansh "
+            f"{len(not_found)} sistemi in tabella non risultano nella fonte "
             f"(lasciati invariati, probabile mancanza di dati recenti nel log di volo): "
             + ", ".join(not_found)
         )
@@ -308,11 +380,7 @@ def sync_about(file_path, spansh_systems):
 # Sync map/json_files/sistemi.json
 # ---------------------------------------------------------------------------
 
-def _station_service_names(station):
-    return {d["name"] if isinstance(d, dict) else d for d in (station.get("services") or [])}
-
-
-def sync_map(file_path, spansh_systems, stations):
+def sync_map(file_path, fleet_systems, computed_extra):
     with open(file_path, encoding="utf-8") as f:
         data = json.load(f)
 
@@ -325,7 +393,7 @@ def sync_map(file_path, spansh_systems, stations):
     by_name = {s["name"].strip().lower(): s for s in flotta_entries}
 
     added, status_updated = [], []
-    for system in spansh_systems:
+    for system in fleet_systems:
         key = system["name"].strip().lower()
         desired_status = CAT_CONTROLLATO if system.get("controlling_minor_faction") == FACTION_NAME else CAT_NON_CONTROLLATO
         existing = by_name.get(key)
@@ -348,26 +416,13 @@ def sync_map(file_path, spansh_systems, stations):
             status_updated.append((existing["name"], cat0, desired_status))
             existing["cat"][0] = desired_status
 
-    presence_names = {s["name"].strip().lower() for s in spansh_systems}
+    presence_names = {s["name"].strip().lower() for s in fleet_systems}
     stale = [
         s["name"] for s in flotta_entries
         if s["cat"][0] in (CAT_CONTROLLATO, CAT_NON_CONTROLLATO) and s["name"].strip().lower() not in presence_names
     ]
 
     # -- Material Trader / Technology Broker / Record Cleaner --------------
-
-    computed_extra = {}
-    for station in stations:
-        sysname = station["system_name"]
-        cats = computed_extra.setdefault(sysname, set())
-        if "Record Cleaner" in _station_service_names(station):
-            cats.add(RECORD_CLEANER_CAT)
-        tb = station.get("technology_broker")
-        if tb in TECH_BROKER_CAT:
-            cats.add(TECH_BROKER_CAT[tb])
-        mt = station.get("material_trader")
-        if mt in MATERIAL_TRADER_CAT:
-            cats.add(MATERIAL_TRADER_CAT[mt])
 
     poi_added, poi_removed = [], []
     for s in flotta_entries:
@@ -408,13 +463,13 @@ def sync_map(file_path, spansh_systems, stations):
     for name, cats in poi_added:
         print(f"  + {name}: {[cat_label[c] for c in cats]}")
     if poi_removed:
-        print(f"\nCategorie non piu' confermate da Spansh: {len(poi_removed)}")
+        print(f"\nCategorie non piu' confermate dalla fonte: {len(poi_removed)}")
         for name, cats in poi_removed:
             print(f"  - {name}: {[cat_label[c] for c in cats]}")
     if stale:
         print(
-            f"\n{len(stale)} sistemi in mappa non risultano piu' con presenza Flotta Stellare su "
-            f"Spansh (lasciati invariati, verificare a mano): " + ", ".join(stale)
+            f"\n{len(stale)} sistemi in mappa non risultano piu' con presenza Flotta Stellare "
+            f"nella fonte (lasciati invariati, verificare a mano): " + ", ".join(stale)
         )
     print(f"\nTotale sistemi Flotta nella mappa: {len(capitale) + len(rest)}")
 
@@ -422,19 +477,15 @@ def sync_map(file_path, spansh_systems, stations):
 # ---------------------------------------------------------------------------
 
 def main():
-    print("Scarico da Spansh tutti i sistemi con presenza di Flotta Stellare...")
-    spansh_systems = fetch_all_presence_systems()
-    print(f"Trovati {len(spansh_systems)} sistemi su Spansh.")
+    print("Scarico i sistemi con presenza di Flotta Stellare...")
+    source, systems, extra = fetch_systems()
+    print(f"Fonte: {source}, {len(systems)} sistemi.")
 
     print(f"\n== {ABOUT_PATH} ==")
-    sync_about(ABOUT_PATH, spansh_systems)
+    sync_about(ABOUT_PATH, systems)
 
     print(f"\n== {MAP_PATH} ==")
-    names = [s["name"] for s in spansh_systems]
-    print("Scarico le stazioni dei sistemi (Material Trader/Technology Broker/Record Cleaner)...")
-    stations = fetch_stations_for_systems(names)
-    print(f"Trovate {len(stations)} stazioni.")
-    sync_map(MAP_PATH, spansh_systems, stations)
+    sync_map(MAP_PATH, systems, extra)
 
 
 if __name__ == "__main__":
