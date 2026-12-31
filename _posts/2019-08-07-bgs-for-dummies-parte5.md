@@ -1,14 +1,15 @@
 ---
 layout: post
-title:  "La Galassia non si conquisterà da sola: BGS for Dummies - Strategia e Underming"
+title:  "La Galassia non si conquisterà da sola: BGS for Dummies - Strategia e Undermining"
 image: "/images/posts/bgs-for-dummies/srv_city.jpg"
 date:   2019-08-07
+last_modified_at: 2026-12-31
 excerpt: "Nella quinta ed ultima parte della nostra guida sulla Background Simulation in Elite Dangerous vediamo come pilotare l'espansione: Retreat, Undermining e Strategia"
 tags: guide bgs tutorial
 author: habba-nero
 sticky: no
 ---
-Concludiamo con questo ultimo capitolo la simulazione che coinvolge la nostra Fazione. Flotta Stellare è riuscita ad espandersi in un altro sistema e, visto che come ben sappiamo l'appetito vien mangiando, ha di nuovo volgia di aumentare il proprio dominio sulla Galassia. Ma c'è un problema: il vicinato non è dei migliori.
+Concludiamo con questo ultimo capitolo la simulazione che coinvolge la nostra Fazione. Flotta Stellare è riuscita ad espandersi in un altro sistema e, visto che come ben sappiamo l'appetito vien mangiando, ha di nuovo voglia di aumentare il proprio dominio sulla Galassia. Ma c'è un problema: il vicinato non è dei migliori.
 
 <div class="box">
 <i class="fa fa-quote-left fa-lg" aria-hidden="true" style="color: #f07b05;"></i>&nbsp;<b>Scenario:</b>&nbsp;Intorno ai sistemi controllati dalla Flotta Stellare non ci sono più sistemi interessanti disponibili per espandersi. I prossimi sono: Teeg, a 7 LY di distanza, con un solo un outpost lontano dalla stella, nessuna RES ed abitato da sei fazioni, ed altri 6 sistemi con più o meno le stesse (brutte) caratteristiche. L’ottavo sistema -a 15 LY di distanza- è finalmente interessante: popoloso, ad economia industriale, due stazioni “grandi” e svariate installazioni.</div>
